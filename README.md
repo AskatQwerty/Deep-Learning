@@ -1,4 +1,4 @@
-# Deep Learning Journey
+# Deep Learning 
 
 This repository contains my weekly deep learning experiments and projects.
 
