@@ -9,6 +9,7 @@ I am learning how different neural network architectures work, how to train them
 | Week | Topic | Dataset |
 |---|---|---|
 | 01 | MLP and Activation Functions | MNIST |
+| 02 | Moons,Vanishing grad,Weigts initialization | Moons |
 
 
 ## Technologies
