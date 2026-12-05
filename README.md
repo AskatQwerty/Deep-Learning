@@ -11,7 +11,7 @@ I am learning how different neural network architectures work, how to train them
 | 01 | MLP and Activation Functions | MNIST |
 | 02 | Moons,Vanishing grad,Weigts initialization | Moons |
 | 03 | Regularization,L1,L2,DropOut | MNIST |
-| 01 | CNN | FashionMNIST |
+| 01 | CNN and comparison with MLP | FashionMNIST |
 
 
 ## Technologies
